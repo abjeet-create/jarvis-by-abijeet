@@ -1,0 +1,11 @@
+# private keys - never upload
+groq_key.txt
+gemini_key.txt
+remote_token.txt
+*_key.txt
+
+# generated
+jarvis_error.txt
+jarvis_notes.txt
+screenshot_*.png
+__pycache__/
